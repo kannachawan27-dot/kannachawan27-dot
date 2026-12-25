@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Kanna 👋
 
-<!--
-**kannachawan27-dot/kannachawan27-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student at Malla Reddy Vishwavidyapeeth
 
-Here are some ideas to get you started:
+💻 Interested in Technology, Innovation & Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔐 Exploring Cybersecurity and Web Development
+
+🤖 Learning AI-assisted Development
+
+🚀 Learning by Building Projects and Improving Every Day
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/kannachawan0809/)
